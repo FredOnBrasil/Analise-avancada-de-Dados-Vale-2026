@@ -1,0 +1,21 @@
+sequencia,alarme_1,alarme_2,count_pre,count_norm,freq_pre,freq_norm,lift
+Engine Coolant Level - Inactive → Engine Coolant Level - Active,Engine Coolant Level - Inactive,Engine Coolant Level - Active,1217853,1,0.213734,4e-06,52412.53
+Engine Coolant Level - Active → Engine Coolant Level - Inactive,Engine Coolant Level - Active,Engine Coolant Level - Inactive,1287672,5,0.225987,1.2e-05,18472.439
+Right Front Brake Temperature - Inactive → Right Front Brake Temperature - Inactive,Right Front Brake Temperature - Inactive,Right Front Brake Temperature - Inactive,184040,0,0.032299,2e-06,15840.996
+Engine Coolant Level - Inactive → Engine Coolant Level - Inactive,Engine Coolant Level - Inactive,Engine Coolant Level - Inactive,222985,6,0.039134,1.4e-05,2741.876
+Engine Coolant Level - Active → Engine Coolant Level - Active,Engine Coolant Level - Active,Engine Coolant Level - Active,83008,3,0.014568,8e-06,1786.2
+Right Front Brake Temperature - Inactive → Dipper ,Right Front Brake Temperature - Inactive,Dipper ,24266,1,0.004259,4e-06,1044.332
+Right Front Brake Temperature - Inactive → Body Up,Right Front Brake Temperature - Inactive,Body Up,9457,0,0.00166,2e-06,813.999
+Ambient Air Temperature - Active → Engine Coolant Level - Active,Ambient Air Temperature - Active,Engine Coolant Level - Active,9327,0,0.001637,2e-06,802.809
+Dipper  → Right Front Brake Temperature - Inactive,Dipper ,Right Front Brake Temperature - Inactive,17644,1,0.003097,4e-06,759.342
+Cycle → Right Front Brake Temperature - Inactive,Cycle,Right Front Brake Temperature - Inactive,8009,0,0.001406,2e-06,689.364
+Load → Right Front Brake Temperature - Inactive,Load,Right Front Brake Temperature - Inactive,6731,0,0.001181,2e-06,579.362
+Ambient Air Temperature - Active → Engine Coolant Level - Inactive,Ambient Air Temperature - Active,Engine Coolant Level - Inactive,6365,0,0.001117,2e-06,547.859
+Engine Coolant Level - Inactive → Ambient Air Temperature - Active,Engine Coolant Level - Inactive,Ambient Air Temperature - Active,6295,0,0.001105,2e-06,541.834
+Engine Coolant Level - Active → Ambient Air Temperature - Active,Engine Coolant Level - Active,Ambient Air Temperature - Active,5399,0,0.000948,2e-06,464.712
+Parking Brake - Active → Parking Brake - Inactive,Parking Brake - Active,Parking Brake - Inactive,4156,0,0.000729,2e-06,357.722
+Engine Coolant Level - Inactive → Shutdown Inputs - Inactive,Engine Coolant Level - Inactive,Shutdown Inputs - Inactive,3871,0,0.000679,2e-06,333.191
+Engine Coolant Level - Inactive → Shutdown Inputs - Active,Engine Coolant Level - Inactive,Shutdown Inputs - Active,3830,0,0.000672,2e-06,329.662
+Engine Coolant Level - Inactive → Aftercooler Level - Inactive,Engine Coolant Level - Inactive,Aftercooler Level - Inactive,3699,0,0.000649,2e-06,318.386
+Aftercooler Level - Inactive → Engine Coolant Level - Inactive,Aftercooler Level - Inactive,Engine Coolant Level - Inactive,3681,0,0.000646,2e-06,316.837
+Right Front Brake Temperature - Inactive → Cycle,Right Front Brake Temperature - Inactive,Cycle,3545,0,0.000622,2e-06,305.131
